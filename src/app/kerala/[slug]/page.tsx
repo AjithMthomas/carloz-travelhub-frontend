@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { baseOpenGraph } from "@/lib/meta";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, CalendarDays, Compass, MapPin, Sparkles, UtensilsCrossed } from "lucide-react";
@@ -34,10 +35,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const d = districts.find((x) => x.slug === slug);
   if (!d) return {};
+  const title = `${d.name} travel guide`;
+  const description = `${d.line} What to see in ${d.name}, the place most visitors miss, what to eat and the best months to go.`;
   return {
-    title: `${d.name} travel guide`,
-    description: `${d.line} What to see in ${d.name}, the place most visitors miss, what to eat and the best months to go.`,
-    openGraph: { images: [photo(d.photo).sizes["1280"] ?? photo(d.photo).src] },
+    title,
+    description,
+    openGraph: { ...baseOpenGraph, title, description, images: [photo(d.photo).sizes["1280"] ?? photo(d.photo).src] },
   };
 }
 

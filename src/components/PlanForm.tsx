@@ -6,7 +6,7 @@ import { Photo } from "./Photo";
 import { Reveal } from "./Reveal";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 import { primaryDesk, site } from "@/lib/data";
-import { tripMessage, waLink, type TripRequest } from "@/lib/whatsapp";
+import { openWhatsApp, tripMessage, waLink, type TripRequest } from "@/lib/whatsapp";
 import { PLAN_EVENT } from "@/lib/plan";
 
 const STARTS = ["Kochi airport (COK)", "Thiruvananthapuram airport (TRV)", "Kozhikode airport (CCJ)", "Kannur airport (CNN)", "A railway station", "Somewhere else"];
@@ -21,17 +21,36 @@ export function PlanForm() {
   const nameRef = useRef<HTMLInputElement>(null);
   const datesRef = useRef<HTMLInputElement>(null);
   const peopleRef = useRef<HTMLInputElement>(null);
+  const flashTimer = useRef<number | undefined>(undefined);
 
   // a district, a journey or a month chosen elsewhere on the page lands in the form
   useEffect(() => {
     const on = (e: Event) => {
       const d = (e as CustomEvent<Partial<TripRequest>>).detail ?? {};
-      setReq((r) => ({ ...r, ...d, notes: d.notes ? (r.notes?.trim() ? `${r.notes}\n${d.notes}` : d.notes) : r.notes }));
+      // fills what is still empty and adds a note once; never overwrites what the visitor typed
+      setReq((r) => {
+        const notes = r.notes?.trim() ?? "";
+        const note = d.notes?.trim();
+        const addNote = !!note && !notes.split("\n").includes(note);
+        return {
+          ...r,
+          name: r.name?.trim() ? r.name : d.name ?? r.name,
+          dates: r.dates?.trim() ? r.dates : d.dates ?? r.dates,
+          travellers: r.travellers?.trim() ? r.travellers : d.travellers ?? r.travellers,
+          start: r.start || d.start,
+          interests: d.interests ? Array.from(new Set([...(r.interests ?? []), ...d.interests])) : r.interests,
+          notes: addNote ? (notes ? `${notes}\n${note}` : note) : r.notes,
+        };
+      });
       setFlash(true);
-      window.setTimeout(() => setFlash(false), 1600);
+      window.clearTimeout(flashTimer.current);
+      flashTimer.current = window.setTimeout(() => setFlash(false), 1600);
     };
     window.addEventListener(PLAN_EVENT, on);
-    return () => window.removeEventListener(PLAN_EVENT, on);
+    return () => {
+      window.removeEventListener(PLAN_EVENT, on);
+      window.clearTimeout(flashTimer.current);
+    };
   }, []);
 
   const set = (k: keyof TripRequest) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
@@ -57,7 +76,7 @@ export function PlanForm() {
       ({ name: nameRef, dates: datesRef, travellers: peopleRef })[first].current?.focus();
       return;
     }
-    window.open(waLink(primaryDesk.wa, tripMessage(req)), "_blank", "noopener");
+    openWhatsApp(waLink(primaryDesk.wa, tripMessage(req)));
   };
 
   return (
@@ -92,7 +111,7 @@ export function PlanForm() {
             <div className="mt-8 grid gap-5 sm:grid-cols-2">
               <TextField id="pf-name" label="Your name" autoComplete="name" value={req.name ?? ""} onChange={set("name")} error={errors.name} inputRef={nameRef} className="sm:col-span-2" />
               <TextField id="pf-dates" label="Travel dates" placeholder="For example, 12 to 18 January" value={req.dates ?? ""} onChange={set("dates")} error={errors.dates} inputRef={datesRef} />
-              <TextField id="pf-people" label="Travellers" inputMode="numeric" placeholder="For example, 2 adults, 1 child" value={req.travellers ?? ""} onChange={set("travellers")} error={errors.travellers} inputRef={peopleRef} />
+              <TextField id="pf-people" label="Travellers" placeholder="For example, 2 adults, 1 child" value={req.travellers ?? ""} onChange={set("travellers")} error={errors.travellers} inputRef={peopleRef} />
               <div className="field sm:col-span-2">
                 <label htmlFor="pf-start">Starting from</label>
                 <select id="pf-start" className="input" value={req.start ?? ""} onChange={set("start")}>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { baseOpenGraph } from "@/lib/meta";
 import Link from "next/link";
 import { ArrowDown, ArrowRight, Clock, MapPin, Soup, Flame, ClipboardList } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -11,11 +12,14 @@ import { FoodMenu } from "@/components/FoodMenu";
 import { dishes, journeys, photo, primaryDesk } from "@/lib/data";
 import { waLink } from "@/lib/whatsapp";
 
+const title = "Kerala food: 21 dishes to eat on your trip";
+const description =
+  "Sadya on a banana leaf, appam and stew, Thalassery biryani, karimeen fry, Kozhikode halwa and more: what to eat in Kerala, vegetarian and non-vegetarian, and where each dish is best.";
+
 export const metadata: Metadata = {
-  title: "Kerala food: 21 dishes to eat on your trip",
-  description:
-    "Sadya on a banana leaf, appam and stew, Thalassery biryani, karimeen fry, Kozhikode halwa and more: what to eat in Kerala, vegetarian and non-vegetarian, and where each dish is best.",
-  openGraph: { images: [photo("aranmula-valla-sadhya").sizes["1280"] ?? photo("aranmula-valla-sadhya").src] },
+  title,
+  description,
+  openGraph: { ...baseOpenGraph, title, description, images: [photo("aranmula-valla-sadhya").sizes["1280"] ?? photo("aranmula-valla-sadhya").src] },
 };
 
 const TIPS = [

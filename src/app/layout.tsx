@@ -3,12 +3,15 @@ import { Anek_Malayalam, Caveat, Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
 import "./sections.css";
 import { SmoothScroll } from "@/components/SmoothScroll";
+import { baseOpenGraph } from "@/lib/meta";
 
 const anek = Anek_Malayalam({ subsets: ["latin", "malayalam"], axes: ["wdth"], variable: "--font-anek", display: "swap" });
 const hanken = Hanken_Grotesk({ subsets: ["latin"], variable: "--font-hanken", display: "swap" });
 const caveat = Caveat({ subsets: ["latin"], weight: ["600"], variable: "--font-caveat", display: "swap" });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
+// share images need an absolute address: the domain when it is set, else the Vercel address, else local
+const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL;
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? (vercelHost ? `https://${vercelHost}` : "http://localhost:3000");
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -20,8 +23,7 @@ export const metadata: Metadata = {
     "Tour packages, partner stays and vehicles with our own drivers in all 14 districts of Kerala, planned by a Wayanad team on WhatsApp.",
   icons: { icon: "/favicon.svg" },
   openGraph: {
-    type: "website",
-    siteName: "CARLOZ Travel Hub",
+    ...baseOpenGraph,
     title: "Kerala tours across all 14 districts",
     description: "Houseboats, tea country, Theyyam nights and ghat roads, planned and driven by one Kerala team.",
     images: ["/og.jpg"],

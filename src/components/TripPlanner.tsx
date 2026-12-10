@@ -3,7 +3,7 @@ import { useState } from "react";
 import { CalendarDays, ChevronDown, MapPin, Users } from "lucide-react";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 import { districts, primaryDesk, site } from "@/lib/data";
-import { waLink } from "@/lib/whatsapp";
+import { waLink, openWhatsApp } from "@/lib/whatsapp";
 
 const TRAVELLERS = ["1", "2", "3", "4", "5 to 6", "7 to 12", "13 to 20", "More than 20"];
 
@@ -28,7 +28,7 @@ export function TripPlanner() {
       target="_blank"
       onSubmit={(e) => {
         e.preventDefault();
-        window.open(waLink(primaryDesk.wa, text), "_blank", "noopener");
+        openWhatsApp(waLink(primaryDesk.wa, text));
       }}
       aria-label="Plan a trip"
     >

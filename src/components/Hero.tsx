@@ -69,18 +69,21 @@ export function Hero() {
 
   // the next photograph dissolves in once it has loaded; the loading screen's time is added to the first hold
   useEffect(() => {
-    if (reduce || paused || !onScreen || photos.length < 2) return;
+    if (reduce || paused || !onScreen || photos.length < 2 || retry > 10) return;
     const intro = document.documentElement.classList.contains("intro") ? 2400 : 0;
     const t = window.setTimeout(() => {
-      const next = (active + 1) % photos.length;
-      const img = slideRefs.current[next]?.querySelector("img");
-      if (img && img.complete && img.naturalWidth > 0) {
-        setPrev(active);
-        setActive(next);
-        setRetry(0);
-      } else {
-        setRetry((r) => r + 1);
+      // the next photograph that has loaded; one that failed or is still loading is passed over
+      for (let k = 1; k < photos.length; k++) {
+        const next = (active + k) % photos.length;
+        const img = slideRefs.current[next]?.querySelector("img");
+        if (img && img.complete && img.naturalWidth > 0) {
+          setPrev(active);
+          setActive(next);
+          setRetry(0);
+          return;
+        }
       }
+      setRetry((r) => r + 1);
     }, retry > 0 ? 1200 : HOLD_MS + intro);
     return () => window.clearTimeout(t);
   }, [active, paused, onScreen, reduce, retry, photos.length]);

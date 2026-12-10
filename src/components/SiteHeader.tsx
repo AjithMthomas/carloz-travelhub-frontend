@@ -6,6 +6,7 @@ import { Logo } from "./Logo";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 import { desks } from "@/lib/data";
 import { waLink } from "@/lib/whatsapp";
+import { SCROLL_LOCK_EVENT } from "@/lib/plan";
 
 const LINKS = [
   { href: "#packages", label: "Packages" },
@@ -26,17 +27,22 @@ export function SiteHeader({ base = "", onDark = false }: { base?: string; onDar
   useMotionValueEvent(scrollY, "change", (y) => {
     const prev = scrollY.getPrevious() ?? 0;
     setSolid(y > 24);
-    setHidden(y > 480 && y > prev + 4 && !open);
-    if (y < prev - 4) setHidden(false);
+    if (y <= 480 || y < prev - 4) setHidden(false);
+    else if (y > prev + 4 && !open) setHidden(true);
   });
 
   const dark = onDark && !solid && !open;
 
   useEffect(() => {
     document.documentElement.style.overflow = open ? "hidden" : "";
+    window.dispatchEvent(new CustomEvent(SCROLL_LOCK_EVENT, { detail: open }));
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.documentElement.style.overflow = "";
+      window.dispatchEvent(new CustomEvent(SCROLL_LOCK_EVENT, { detail: false }));
+    };
   }, [open]);
 
   return (
