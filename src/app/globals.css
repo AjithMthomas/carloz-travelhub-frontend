@@ -213,6 +213,13 @@ a { text-underline-offset: 0.2em; }
 @media (hover: hover) { .nav-link:hover::after { transform: scaleX(1); transform-origin: left; } }
 
 /* ---------------------------------------------------------------- header over a dark photograph */
+/* the bar takes the colour of the section under it (SiteHeader sets --ground), clear over the top of the hero */
+.site-header { --ground: 243 244 238; background-color: rgb(var(--ground) / 0); color: var(--color-ink);
+  transition: background-color 520ms var(--ease-out-expo), box-shadow 520ms var(--ease-out-expo), color 420ms var(--ease-out-expo), backdrop-filter 300ms; }
+.site-header.is-solid { background-color: rgb(var(--ground) / 0.86); -webkit-backdrop-filter: blur(14px) saturate(1.15); backdrop-filter: blur(14px) saturate(1.15);
+  box-shadow: 0 1px 0 rgb(15 42 34 / 0.08), 0 12px 32px -24px rgb(6 42 33 / 0.35); }
+.site-header.is-solid.header-dark { background-color: rgb(var(--ground) / 0.93); box-shadow: 0 1px 0 rgb(243 244 238 / 0.08), 0 12px 32px -22px rgb(0 0 0 / 0.55); }
+.site-header .nav-link, .site-header .icon-btn { transition: color 420ms var(--ease-out-expo), background-color 200ms, border-color 420ms, transform 200ms var(--ease-out-expo); }
 .header-dark { color: var(--color-on-green); }
 .header-dark .nav-link { color: var(--color-on-green); }
 .header-dark .icon-btn { color: var(--color-on-green); border-color: rgb(243 244 238 / 0.35); background: rgb(6 42 33 / 0.2); }

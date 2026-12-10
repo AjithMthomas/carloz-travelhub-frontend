@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "motion/react";
 import { ArrowRight, Menu, X } from "lucide-react";
 import { Logo } from "./Logo";
@@ -17,12 +17,37 @@ const LINKS = [
   { href: "#seasons", label: "Seasons" },
 ];
 
-/** One bar: clear over the hero, mist once the page moves, tucked away while reading down and back on the way up. */
+const MIST = "243 244 238";
+
+/** The first solid background at or above an element, as "r g b"; the page's own ground when none is set. */
+function groundOf(el: HTMLElement | null): string {
+  for (let e = el; e; e = e.parentElement) {
+    const n = getComputedStyle(e).backgroundColor.match(/[\d.]+/g)?.map(Number);
+    if (n && (n.length < 4 || n[3] > 0.5)) return `${n[0]} ${n[1]} ${n[2]}`;
+  }
+  return MIST;
+}
+
+/** Dark enough that the bar's text should turn light (relative luminance under 0.35). */
+function isDark(rgb: string): boolean {
+  const [r, g, b] = rgb.split(" ").map((v) => {
+    const c = Number(v) / 255;
+    return c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+  });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b < 0.35;
+}
+
+const toHex = (rgb: string) => `#${rgb.split(" ").map((v) => Number(v).toString(16).padStart(2, "0")).join("")}`;
+
+/** One bar that takes on the colour of whichever section is under it, clear over the top of the hero,
+    tucked away while reading down and back on the way up. On phones the browser's own bar follows too. */
 export function SiteHeader({ base = "", onDark = false }: { base?: string; onDark?: boolean }) {
   const { scrollY } = useScroll();
+  const headerRef = useRef<HTMLElement>(null);
   const [solid, setSolid] = useState(false);
   const [hidden, setHidden] = useState(false);
   const [open, setOpen] = useState(false);
+  const [ground, setGround] = useState(onDark ? "11 42 32" : MIST);
 
   useMotionValueEvent(scrollY, "change", (y) => {
     const prev = scrollY.getPrevious() ?? 0;
@@ -31,7 +56,36 @@ export function SiteHeader({ base = "", onDark = false }: { base?: string; onDar
     else if (y > prev + 4 && !open) setHidden(true);
   });
 
-  const dark = onDark && !solid && !open;
+  // read the section under the middle of the bar, once a frame at most
+  useEffect(() => {
+    let raf = 0;
+    const meta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+    const read = () => {
+      raf = 0;
+      const line = (headerRef.current?.offsetHeight ?? 72) / 2;
+      const sections = document.querySelectorAll<HTMLElement>("main > section, footer");
+      for (const s of sections) {
+        const r = s.getBoundingClientRect();
+        if (r.top <= line && r.bottom > line) {
+          const g = s.dataset.ground ?? groundOf(s);
+          setGround((prev) => (prev === g ? prev : g));
+          if (meta && meta.content !== toHex(g)) meta.content = toHex(g);
+          return;
+        }
+      }
+    };
+    const queue = () => { if (!raf) raf = requestAnimationFrame(read); };
+    read();
+    window.addEventListener("scroll", queue, { passive: true });
+    window.addEventListener("resize", queue);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("scroll", queue);
+      window.removeEventListener("resize", queue);
+    };
+  }, []);
+
+  const dark = isDark(ground) && !open;
 
   useEffect(() => {
     document.documentElement.style.overflow = open ? "hidden" : "";
@@ -51,9 +105,9 @@ export function SiteHeader({ base = "", onDark = false }: { base?: string; onDar
         Skip to content
       </a>
       <motion.header
-        className={`fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow,backdrop-filter] duration-300 ${
-          solid ? "bg-mist/88 shadow-[0_1px_0_rgb(15_42_34/0.08),0_12px_32px_-24px_rgb(6_42_33/0.35)] backdrop-blur-md" : "bg-transparent"
-        } ${dark ? "header-dark" : ""}`}
+        ref={headerRef}
+        className={["site-header fixed inset-x-0 top-0 z-50", solid && !open ? "is-solid" : "", dark ? "header-dark" : ""].join(" ")}
+        style={{ ["--ground" as string]: open ? MIST : ground }}
         animate={{ y: hidden ? "-100%" : "0%" }}
         transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
       >
