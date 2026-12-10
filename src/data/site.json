@@ -1,0 +1,363 @@
+{
+ "brand": {
+  "name": "CARLOZ",
+  "descriptor": "Travel Hub",
+  "full": "CARLOZ | TRAVEL HUB",
+  "line": "Led by Faith. Driven by Adventure."
+ },
+ "desks": [
+  {
+   "label": "Desk 1",
+   "role": "Trips and bookings",
+   "display": "+91 62388 13608",
+   "wa": "916238813608"
+  },
+  {
+   "label": "Desk 2",
+   "role": "Trip coordinator",
+   "display": "+91 81578 45547",
+   "wa": "918157845547"
+  }
+ ],
+ "hero": {
+  "h1": "Kerala tours from the forests of Wayanad",
+  "accent": "forests of Wayanad",
+  "lead": "Wildlife, tea hills, backwaters and Theyyam nights across Kerala, planned and driven by a team that lives here.",
+  "photos": [
+   "parambikulam-chital",
+   "great-hornbill",
+   "wayanad-giant-squirrel"
+  ]
+ },
+ "ways": [
+  {
+   "key": "journeys",
+   "name": "Tour packages",
+   "line": "Three to twelve-day routes, from the backwaters to the Malabar coast, changed to fit your dates.",
+   "photo": "alappuzha-snake-boat",
+   "href": "#journeys"
+  },
+  {
+   "key": "vehicles",
+   "name": "Vehicles with our drivers",
+   "line": "Sedans, Innova-type SUVs, Tempo Travellers and coaches, driven by our own team.",
+   "photo": "thamarassery-churam",
+   "href": "#vehicles"
+  },
+  {
+   "key": "stays",
+   "name": "Partner stays",
+   "line": "Houseboats, heritage homes, plantation bungalows and Ayurveda retreats, booked with the route.",
+   "photo": "houseboat-interior",
+   "href": "#stays"
+  },
+  {
+   "key": "culture",
+   "name": "Culture and food",
+   "line": "Theyyam nights, Kathakali, Kalaripayattu, toddy-shop lunches and sadya on a banana leaf.",
+   "photo": "kalaripayattu",
+   "href": "#chapters"
+  },
+  {
+   "key": "hidden",
+   "name": "Hidden places",
+   "line": "Kolukkumalai at sunrise, Gavi's forest lake, Munroe Island's canals: places most packages skip.",
+   "photo": "kolukkumalai-ridges",
+   "href": "#districts"
+  }
+ ],
+ "journeys": [
+  {
+   "slug": "backwaters-and-high-ranges",
+   "name": "Backwaters and high ranges",
+   "days": 6,
+   "route": "Kochi, Munnar, Thekkady, Alappuzha",
+   "line": "Tea country, a spice farm walk and a night on a houseboat.",
+   "season": "September to March",
+   "photo": "alappuzha-canal",
+   "landing": true,
+   "tags": [
+    "Backwaters",
+    "Hills"
+   ]
+  },
+  {
+   "slug": "malabar-coast-and-theyyam",
+   "name": "Malabar coast and Theyyam",
+   "days": 7,
+   "route": "Kozhikode, Kannur, Bekal, Wayanad",
+   "line": "Theyyam after dark, the drive-in beach at Muzhappilangad and Bekal Fort.",
+   "season": "November to April",
+   "photo": "theyyam-portrait",
+   "landing": true,
+   "tags": [
+    "Culture",
+    "Coast"
+   ]
+  },
+  {
+   "slug": "wayanad-hills-weekend",
+   "name": "Wayanad hills weekend",
+   "days": 3,
+   "route": "Thamarassery churam, Chembra, Banasura",
+   "line": "Our home ground: nine hairpins up, a peak trek and a dam at sunset.",
+   "season": "All year",
+   "photo": "wayanad-tea",
+   "landing": true,
+   "tags": [
+    "Hills",
+    "Weekend"
+   ]
+  },
+  {
+   "slug": "kerala-end-to-end",
+   "name": "Kerala end to end",
+   "days": 12,
+   "route": "Bekal to Varkala",
+   "line": "Malabar, Kochi, Munnar, the backwaters and the cliffs, north to south.",
+   "season": "October to March",
+   "photo": "varkala-cliff",
+   "landing": true,
+   "tags": [
+    "Backwaters",
+    "Hills",
+    "Coast",
+    "Culture"
+   ]
+  },
+  {
+   "slug": "kerala-food-trail",
+   "name": "A food trail through Kerala",
+   "days": 5,
+   "route": "Kozhikode, Thalassery, Kochi, Kumarakom",
+   "line": "Halwa on SM Street, Thalassery biryani, toddy-shop fish curry, a full sadya.",
+   "season": "All year",
+   "photo": "aranmula-valla-sadhya",
+   "landing": true,
+   "tags": [
+    "Food",
+    "Culture"
+   ]
+  },
+  {
+   "slug": "adventure-kerala",
+   "name": "Adventure Kerala",
+   "days": 5,
+   "route": "Wayanad, Vagamon, Varkala",
+   "line": "A peak trek, a bamboo raft, a paragliding flight and a surf lesson.",
+   "season": "October to May",
+   "photo": "vagamon-meadows",
+   "landing": true,
+   "tags": [
+    "Adventure",
+    "Hills"
+   ]
+  },
+  {
+   "slug": "monsoon-ayurveda",
+   "name": "Monsoon Ayurveda",
+   "days": 8,
+   "route": "Kovalam or Kumarakom",
+   "line": "A course of treatments at a partner Ayurveda retreat, in the season it suits best.",
+   "season": "June to September",
+   "photo": "thrissur-athirappilly",
+   "landing": false,
+   "tags": [
+    "Ayurveda"
+   ]
+  },
+  {
+   "slug": "wayanad-coorg-ooty",
+   "name": "Wayanad, Coorg and Ooty",
+   "days": 6,
+   "route": "Three states by road",
+   "line": "Kerala's hills into Karnataka's coffee estates and the Nilgiris.",
+   "season": "October to May",
+   "photo": "nilgiri-railway",
+   "landing": false,
+   "tags": [
+    "Hills",
+    "Road trip"
+   ]
+  }
+ ],
+ "chapters": [
+  {
+   "title": "The backwaters",
+   "line": "Lakes, canals and rivers fed by Kerala's 44 rivers. Mornings on Vembanad, afternoons in Kuttanad's village canals.",
+   "photo": "kumbalangi-backwater"
+  },
+  {
+   "title": "The high ranges",
+   "line": "Tea and cardamom country in the Western Ghats: Munnar at about 1,600 metres, Vagamon's meadows, Wayanad's coffee.",
+   "photo": "pathanamthitta-gavi"
+  },
+  {
+   "title": "The coast",
+   "line": "About 580 km of shoreline, from the walls of Bekal Fort to the cliffs at Varkala.",
+   "photo": "bekal-fort"
+  },
+  {
+   "title": "Ritual and stage",
+   "line": "Theyyam in Malabar's village shrines, Kathakali in Kochi's theatres, the temple festivals of Thrissur.",
+   "photo": "kathakali"
+  },
+  {
+   "title": "The table",
+   "line": "Sadya on a banana leaf, Thalassery biryani, karimeen fried in leaf, halwa from Kozhikode's SM Street.",
+   "photo": "aranmula-valla-sadhya"
+  }
+ ],
+ "vehicles": [
+  {
+   "name": "Sedan or hatchback",
+   "seats": "4 seats",
+   "for": "Airport runs and couples"
+  },
+  {
+   "name": "SUV or MUV, Innova type",
+   "seats": "6 to 7 seats",
+   "for": "Families and hill roads"
+  },
+  {
+   "name": "Tempo Traveller",
+   "seats": "12 to 17 seats",
+   "for": "Groups and college trips"
+  },
+  {
+   "name": "Mini bus or coach",
+   "seats": "20 seats and up",
+   "for": "Weddings, events and large groups"
+  }
+ ],
+ "stays": [
+  {
+   "name": "Houseboats",
+   "where": "Alappuzha and Kumarakom",
+   "line": "A night on the water with meals cooked on board.",
+   "photo": "houseboat-backwater"
+  },
+  {
+   "name": "Heritage homes",
+   "where": "Kochi, Kottayam and Thrissur",
+   "line": "Old tharavads and nalukettu houses around a courtyard.",
+   "photo": "nalukettu"
+  },
+  {
+   "name": "Plantation stays",
+   "where": "Munnar, Thekkady and Wayanad",
+   "line": "Bungalows on working tea, coffee and spice estates.",
+   "photo": "wayanad-tea-estate"
+  },
+  {
+   "name": "Ayurveda retreats",
+   "where": "Kovalam, Varkala and Kumarakom",
+   "line": "Stays built around a doctor's consultation and daily treatments.",
+   "photo": "ayurveda-room"
+  }
+ ],
+ "seasons": [
+  {
+   "month": "January",
+   "line": "Theyyam season in Kannur and Kasaragod; cool, clear mornings in Munnar."
+  },
+  {
+   "month": "February",
+   "line": "Dry and bright on the coast: Varkala and Kovalam at their best."
+  },
+  {
+   "month": "March",
+   "line": "Attukal Pongala in Thiruvananthapuram in some years; the last of the Theyyam season."
+  },
+  {
+   "month": "April",
+   "line": "Vishu, and Thrissur Pooram in April or May. Head for the hills as the plains warm up."
+  },
+  {
+   "month": "May",
+   "line": "Mango season. Munnar and Wayanad stay cool while the coast gets hot."
+  },
+  {
+   "month": "June",
+   "line": "The monsoon arrives. Waterfalls at full flow and the start of Ayurveda season."
+  },
+  {
+   "month": "July",
+   "line": "Karkidakam, the month for Ayurveda. Aranmula's Vallasadya feasts begin."
+  },
+  {
+   "month": "August",
+   "line": "The Nehru Trophy Boat Race on Punnamada Lake, and Onam in August or September."
+  },
+  {
+   "month": "September",
+   "line": "Onam feasts, the Aranmula boat race and green paddy everywhere."
+  },
+  {
+   "month": "October",
+   "line": "The rains ease, the hills turn green and the Theyyam season starts in the north."
+  },
+  {
+   "month": "November",
+   "line": "The Kalpathy chariot festival in Palakkad; Sabarimala season begins."
+  },
+  {
+   "month": "December",
+   "line": "Theyyam nights in Kannur, clear skies in Munnar and Christmas in Fort Kochi."
+  }
+ ],
+ "steps": [
+  {
+   "title": "Send your dates and interests",
+   "line": "Use the form here or message a desk on WhatsApp."
+  },
+  {
+   "title": "Get a day-by-day plan",
+   "line": "The route, the stays, the vehicle and a written quote, on WhatsApp."
+  },
+  {
+   "title": "Travel with our driver",
+   "line": "The desk stays on the same chat for the whole trip."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Do you only run trips in Wayanad?",
+   "a": "No. We are based in Wayanad and plan trips in all 14 districts, from Kasaragod in the north to Thiruvananthapuram in the south."
+  },
+  {
+   "q": "Which airport should we fly into?",
+   "a": "Kochi (COK) for central Kerala, Thiruvananthapuram (TRV) for the south, and Kozhikode (CCJ) or Kannur (CNN) for Wayanad and Malabar."
+  },
+  {
+   "q": "When is the best time to visit Kerala?",
+   "a": "October to March is dry and cool. June to September is the monsoon: green, quieter and the season for Ayurveda. August brings the snake boat races."
+  },
+  {
+   "q": "How is a trip priced?",
+   "a": "By the route, the vehicle, the stays and the size of your group. We send a day-by-day plan and a written quote on WhatsApp before you confirm anything."
+  },
+  {
+   "q": "Can we book only a vehicle and driver?",
+   "a": "Yes. Sedans, SUVs, Tempo Travellers and coaches are available with our own drivers, for a day or for a whole trip."
+  },
+  {
+   "q": "Do you book hotels and houseboats?",
+   "a": "Yes, at partner properties across Kerala: houseboats, heritage homes, plantation stays and Ayurveda retreats, chosen to fit your route and budget."
+  }
+ ],
+ "interests": [
+  "Backwaters",
+  "Hills and tea",
+  "Culture and festivals",
+  "Food",
+  "Wildlife",
+  "Beaches",
+  "Ayurveda",
+  "Adventure"
+ ],
+ "stats": {
+  "visitors2025": "2.58 crore",
+  "source": "Kerala Tourism Department figures for 2025, reported February 2026"
+ }
+}

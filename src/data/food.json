@@ -1,0 +1,242 @@
+{
+ "groups": [
+  { "id": "veg", "label": "Vegetarian" },
+  { "id": "meat", "label": "Meat" },
+  { "id": "seafood", "label": "Seafood" },
+  { "id": "sweet", "label": "Sweets and snacks" },
+  { "id": "drink", "label": "Drinks" }
+ ],
+ "dishes": [
+  {
+   "slug": "sadya",
+   "name": "Sadya",
+   "ml": "സദ്യ",
+   "group": "veg",
+   "veg": true,
+   "photo": "aranmula-valla-sadhya",
+   "line": "The feast on a banana leaf: rice with two dozen or more dishes, from pickles to payasam, eaten by hand. Biggest at Onam.",
+   "best": "Every district, Aug to Sep at Onam",
+   "district": null
+  },
+  {
+   "slug": "appam-stew",
+   "name": "Appam and stew",
+   "ml": "അപ്പവും സ്റ്റൂവും",
+   "group": "veg",
+   "veg": true,
+   "photo": "food-appam-stew",
+   "line": "Lacy rice hoppers, crisp at the edge and soft in the middle, dipped in a mild coconut-milk stew.",
+   "best": "Kottayam and Kochi breakfasts",
+   "district": "kottayam"
+  },
+  {
+   "slug": "puttu-kadala",
+   "name": "Puttu and kadala curry",
+   "ml": "പുട്ടും കടലക്കറിയും",
+   "group": "veg",
+   "veg": true,
+   "photo": "food-puttu-kadala",
+   "line": "Steamed cylinders of rice and grated coconut with a dark black-chickpea curry. Kerala's everyday breakfast.",
+   "best": "Any morning tea shop",
+   "district": null
+  },
+  {
+   "slug": "idiyappam",
+   "name": "Idiyappam",
+   "ml": "ഇടിയപ്പം",
+   "group": "veg",
+   "veg": true,
+   "photo": "food-idiyappam",
+   "line": "Fine nests of steamed rice noodles, eaten with stew, egg roast or curry.",
+   "best": "Breakfast across Kerala",
+   "district": null
+  },
+  {
+   "slug": "avial",
+   "name": "Avial",
+   "ml": "അവിയൽ",
+   "group": "veg",
+   "veg": true,
+   "photo": "food-avial",
+   "line": "Vegetables cut long and cooked in ground coconut and curd, finished with curry leaves and raw coconut oil.",
+   "best": "Part of every sadya",
+   "district": null
+  },
+  {
+   "slug": "parotta-beef",
+   "name": "Parotta and beef fry",
+   "ml": "പൊറോട്ടയും ബീഫും",
+   "group": "meat",
+   "veg": false,
+   "photo": "food-parotta-beef",
+   "line": "Flaky layered parotta torn into dark, pepper-and-coconut beef fry. The late-night roadside order.",
+   "best": "Thattukadas, the roadside stalls, after dark",
+   "district": null
+  },
+  {
+   "slug": "thalassery-biryani",
+   "name": "Thalassery biryani",
+   "ml": "തലശ്ശേരി ബിരിയാണി",
+   "group": "meat",
+   "veg": false,
+   "photo": "food-thalassery-biryani",
+   "line": "Short-grain kaima rice, ghee and fried onions, layered over chicken or mutton and sealed to cook.",
+   "best": "Thalassery, Kannur",
+   "district": "kannur"
+  },
+  {
+   "slug": "nadan-chicken",
+   "name": "Nadan chicken curry",
+   "ml": "നാടൻ കോഴിക്കറി",
+   "group": "meat",
+   "veg": false,
+   "photo": "food-nadan-chicken",
+   "line": "Home-style chicken in a gravy of roasted coconut, shallots and black pepper. With appam or rice.",
+   "best": "Home kitchens and homestays",
+   "district": null
+  },
+  {
+   "slug": "chatti-pathiri",
+   "name": "Chatti pathiri",
+   "ml": "ചട്ടിപ്പത്തിരി",
+   "group": "meat",
+   "veg": false,
+   "photo": "food-chatti-pathiri",
+   "line": "Thin pancakes layered with spiced meat, cooked slowly in a covered pan and cut in wedges like a cake. A Malabar Ramadan favourite.",
+   "best": "Kozhikode and the Malabar coast",
+   "district": "kozhikode"
+  },
+  {
+   "slug": "karimeen-fry",
+   "name": "Karimeen fry",
+   "ml": "കരിമീൻ വറുത്തത്",
+   "group": "seafood",
+   "veg": false,
+   "photo": "food-karimeen-fry",
+   "line": "Pearl spot, Kerala's state fish, rubbed with chilli and fried whole. Also wrapped in banana leaf as pollichathu.",
+   "best": "The Alappuzha backwaters",
+   "district": "alappuzha"
+  },
+  {
+   "slug": "meen-curry",
+   "name": "Meen curry",
+   "ml": "മീൻ കറി",
+   "group": "seafood",
+   "veg": false,
+   "photo": "food-meen-curry",
+   "line": "Fish in a fiery red curry soured with kudampuli and cooked in a clay pot. Many say it is better the next day.",
+   "best": "Kottayam, with kappa",
+   "district": "kottayam"
+  },
+  {
+   "slug": "prawn-roast",
+   "name": "Chemmeen roast",
+   "ml": "ചെമ്മീൻ റോസ്റ്റ്",
+   "group": "seafood",
+   "veg": false,
+   "photo": "food-prawn-roast",
+   "line": "Prawns roasted down with shallots, chilli and curry leaves until the masala clings.",
+   "best": "Kochi and the coast",
+   "district": "ernakulam"
+  },
+  {
+   "slug": "fish-moilee",
+   "name": "Fish moilee",
+   "ml": "ഫിഷ് മോളി",
+   "group": "seafood",
+   "veg": false,
+   "photo": "food-fish-moilee",
+   "line": "A gentle stew of fish in coconut milk with turmeric, ginger and green chilli. With appam.",
+   "best": "Kochi",
+   "district": "ernakulam"
+  },
+  {
+   "slug": "pazham-pori",
+   "name": "Pazham pori",
+   "ml": "പഴംപൊരി",
+   "group": "sweet",
+   "veg": true,
+   "photo": "food-pazham-pori",
+   "line": "Ripe nendran banana in a light batter, fried golden. Four o'clock, with tea.",
+   "best": "Any tea shop",
+   "district": null
+  },
+  {
+   "slug": "unniyappam",
+   "name": "Unniyappam",
+   "ml": "ഉണ്ണിയപ്പം",
+   "group": "sweet",
+   "veg": true,
+   "photo": "food-unniyappam",
+   "line": "Small round fritters of rice, jaggery and banana, crisp outside and soft inside.",
+   "best": "Temple festivals and bakeries",
+   "district": null
+  },
+  {
+   "slug": "banana-chips",
+   "name": "Banana chips",
+   "ml": "കായ വറുത്തത്",
+   "group": "sweet",
+   "veg": true,
+   "photo": "food-banana-chips",
+   "line": "Raw nendran banana sliced straight into hot coconut oil. Buy them warm from the shop that fries them.",
+   "best": "Kozhikode bakeries",
+   "district": "kozhikode"
+  },
+  {
+   "slug": "kozhikode-halwa",
+   "name": "Kozhikode halwa",
+   "ml": "കോഴിക്കോടൻ ഹൽവ",
+   "group": "sweet",
+   "veg": true,
+   "photo": "food-kozhikode-halwa",
+   "line": "Chewy coconut-oil halwa in every colour, sold by the slab and sliced for tasting.",
+   "best": "SM Street, Kozhikode",
+   "district": "kozhikode"
+  },
+  {
+   "slug": "ela-ada",
+   "name": "Ela ada",
+   "ml": "ഇലയട",
+   "group": "sweet",
+   "veg": true,
+   "photo": "food-ela-ada",
+   "line": "Rice dough filled with coconut and jaggery, folded in banana leaf and steamed.",
+   "best": "Homes and tea shops",
+   "district": null
+  },
+  {
+   "slug": "paal-payasam",
+   "name": "Paal payasam",
+   "ml": "പാൽപ്പായസം",
+   "group": "sweet",
+   "veg": true,
+   "photo": "food-paal-payasam",
+   "line": "Rice cooked slowly in milk and sugar until it turns pale pink and creamy.",
+   "best": "Ambalappuzha, Alappuzha",
+   "district": "alappuzha"
+  },
+  {
+   "slug": "sulaimani",
+   "name": "Sulaimani",
+   "ml": "സുലൈമാനി",
+   "group": "drink",
+   "veg": true,
+   "photo": "food-sulaimani",
+   "line": "Black tea with lemon, poured after biryani in Malabar.",
+   "best": "Kozhikode",
+   "district": "kozhikode"
+  },
+  {
+   "slug": "tender-coconut",
+   "name": "Tender coconut",
+   "ml": "കരിക്ക്",
+   "group": "drink",
+   "veg": true,
+   "photo": "food-tender-coconut",
+   "line": "Cut open at the roadside stall; drink the water, then scoop the soft flesh.",
+   "best": "Every roadside",
+   "district": null
+  }
+ ]
+}

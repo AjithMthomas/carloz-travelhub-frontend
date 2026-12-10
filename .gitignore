@@ -22,3 +22,21 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Next.js
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# design work, kept on this machine only
+comp/
+design/
+reference/
+shots/
+.taste-skill/
+.impeccable/
+PRODUCT.md
+scripts/build-comp.py
+scripts/build-pdf.py
+scripts/refetch-photos.py

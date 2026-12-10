@@ -1,0 +1,380 @@
+[
+  {
+    "slug": "kasaragod",
+    "name": "Kasaragod",
+    "ml": "കാസർഗോഡ്",
+    "region": "Malabar",
+    "photo": "kasaragod-ananthapura",
+    "line": "Kerala's northern tip: a sea fort, a lake temple and Theyyam shrines.",
+    "mustSee": [
+      "Bekal Fort, the largest fort in Kerala",
+      "Ananthapura, Kerala's only lake temple",
+      "Valiyaparamba backwaters",
+      "Chandragiri Fort on the river mouth"
+    ],
+    "hidden": {
+      "name": "Ranipuram",
+      "line": "Grassland hills near the Karnataka border, best walked at sunrise."
+    },
+    "eat": [
+      "Malabar seafood thali",
+      "Kalathappam, the rice cake of the north"
+    ],
+    "do": [
+      "A Theyyam night between December and April",
+      "A houseboat on Valiyaparamba, without the Alappuzha crowds"
+    ],
+    "months": "October to March"
+  },
+  {
+    "slug": "kannur",
+    "name": "Kannur",
+    "ml": "കണ്ണൂർ",
+    "region": "Malabar",
+    "photo": "kannur-theyyam",
+    "line": "The home of Theyyam, handloom weaving and a beach you can drive on.",
+    "mustSee": [
+      "Muzhappilangad, the drive-in beach",
+      "St. Angelo Fort, built by the Portuguese in 1505",
+      "Parassinikadavu, with Theyyam every day",
+      "Arakkal Museum"
+    ],
+    "hidden": {
+      "name": "Paithalmala",
+      "line": "Kannur's highest hill, a forest trek to a grassy top above the clouds."
+    },
+    "eat": [
+      "Thalassery biryani with khaima rice",
+      "Thalassery bakery cakes and snacks"
+    ],
+    "do": [
+      "Theyyam at a village shrine, November to May",
+      "A visit to a handloom weaving cooperative"
+    ],
+    "months": "November to March"
+  },
+  {
+    "slug": "wayanad",
+    "name": "Wayanad",
+    "ml": "വയനാട്",
+    "region": "Malabar",
+    "photo": "wayanad-chembra",
+    "line": "Our home district: peaks, Neolithic caves and coffee country above the ghats.",
+    "mustSee": [
+      "Chembra Peak and its heart-shaped lake",
+      "Edakkal Caves and their Neolithic carvings",
+      "Banasura Sagar, India's largest earth dam",
+      "Kuruva Island by bamboo raft"
+    ],
+    "hidden": {
+      "name": "Kurumbalakotta",
+      "line": "A short climb for a sunrise over a sea of cloud."
+    },
+    "eat": [
+      "Bamboo rice payasam",
+      "Wayanad robusta coffee"
+    ],
+    "do": [
+      "The nine hairpins of the Thamarassery churam",
+      "A plantation stay among coffee and pepper"
+    ],
+    "months": "October to May; June to September for mist and rain"
+  },
+  {
+    "slug": "kozhikode",
+    "name": "Kozhikode",
+    "ml": "കോഴിക്കോട്",
+    "region": "Malabar",
+    "photo": "kozhikode-halwa",
+    "line": "India's first UNESCO City of Literature, and the city of halwa and biryani.",
+    "mustSee": [
+      "Kappad Beach, where Vasco da Gama landed in 1498",
+      "SM Street, the street of sweets",
+      "Beypore and its wooden uru boatyards",
+      "Kozhikode Beach at sunset"
+    ],
+    "hidden": {
+      "name": "Kakkayam",
+      "line": "A dam and forest reserve on the edge of the Malabar Wildlife Sanctuary."
+    },
+    "eat": [
+      "Kozhikode halwa",
+      "Kozhikode biryani and mussel fry"
+    ],
+    "do": [
+      "White-water kayaking at Thusharagiri in the monsoon",
+      "An evening food walk through the old town"
+    ],
+    "months": "October to March"
+  },
+  {
+    "slug": "malappuram",
+    "name": "Malappuram",
+    "ml": "മലപ്പുറം",
+    "region": "Malabar",
+    "photo": "malappuram-bharathapuzha",
+    "line": "Ayurveda, teak forests and the banks of the Bharathapuzha.",
+    "mustSee": [
+      "Kottakkal Arya Vaidya Sala, founded in 1902",
+      "Conolly's Plot in Nilambur, the oldest teak plantation",
+      "Kadalundi Bird Sanctuary",
+      "Thirunavaya on the Bharathapuzha"
+    ],
+    "hidden": {
+      "name": "Kodikuthimala",
+      "line": "A quiet hilltop viewpoint over the Malabar plains."
+    },
+    "eat": [
+      "Pathiri with Malabar curries",
+      "Mappila biryani"
+    ],
+    "do": [
+      "An Ayurveda consultation at Kottakkal",
+      "The Nilambur–Shoranur train through teak forest"
+    ],
+    "months": "September to March"
+  },
+  {
+    "slug": "palakkad",
+    "name": "Palakkad",
+    "ml": "പാലക്കാട്",
+    "region": "Central",
+    "photo": "palakkad-silent-valley",
+    "line": "The gap in the Western Ghats: rice fields, a stone fort and rainforest.",
+    "mustSee": [
+      "Silent Valley National Park",
+      "Palakkad Fort, built in 1766",
+      "Malampuzha Dam and gardens",
+      "The Nelliyampathy hills"
+    ],
+    "hidden": {
+      "name": "Kollengode",
+      "line": "A village of paddy fields and old houses beneath the Ghats."
+    },
+    "eat": [
+      "Agraharam meals in Kalpathy",
+      "Palakkadan matta rice"
+    ],
+    "do": [
+      "The Kalpathy chariot festival in November",
+      "A tiger reserve stay at Parambikulam"
+    ],
+    "months": "September to February"
+  },
+  {
+    "slug": "thrissur",
+    "name": "Thrissur",
+    "ml": "തൃശ്ശൂർ",
+    "region": "Central",
+    "photo": "thrissur-athirappilly",
+    "line": "Kerala's cultural capital, home of the Pooram and the state's largest waterfall.",
+    "mustSee": [
+      "Thrissur Pooram, in April or May",
+      "Athirappilly and Vazhachal falls",
+      "Kerala Kalamandalam at Cheruthuruthy",
+      "Guruvayur Temple"
+    ],
+    "hidden": {
+      "name": "Muziris heritage sites",
+      "line": "Kodungallur's old port, with the Cheraman Juma Masjid."
+    },
+    "eat": [
+      "Temple-town vegetarian meals",
+      "Sharkara upperi, banana chips in jaggery"
+    ],
+    "do": [
+      "A morning watching classes at Kalamandalam",
+      "Pulikali, the tiger dance, at Onam"
+    ],
+    "months": "September to May"
+  },
+  {
+    "slug": "ernakulam",
+    "name": "Ernakulam",
+    "ml": "എറണാകുളം",
+    "region": "Central",
+    "photo": "ernakulam-fishing-nets",
+    "line": "Kochi: fishing nets, spice lanes and the Biennale city.",
+    "mustSee": [
+      "The Chinese fishing nets of Fort Kochi",
+      "Mattancherry Palace",
+      "The Paradesi Synagogue in Jew Town, 1568",
+      "Cherai Beach"
+    ],
+    "hidden": {
+      "name": "Kumbalangi",
+      "line": "A fishing village of canals and crab farms across the water from Kochi."
+    },
+    "eat": [
+      "Karimeen pollichathu, pearl spot in banana leaf",
+      "Appam and stew"
+    ],
+    "do": [
+      "Kathakali in a Fort Kochi theatre",
+      "A ride on the Kochi Water Metro"
+    ],
+    "months": "October to March"
+  },
+  {
+    "slug": "idukki",
+    "name": "Idukki",
+    "ml": "ഇടുക്കി",
+    "region": "Central",
+    "photo": "munnar-tea",
+    "line": "Tea hills, a tiger reserve and South India's highest peak.",
+    "mustSee": [
+      "Munnar's tea estates",
+      "Eravikulam National Park and the Nilgiri tahr",
+      "Thekkady and Periyar Tiger Reserve",
+      "Vagamon's meadows and pine forest"
+    ],
+    "hidden": {
+      "name": "Marayoor and Kanthalloor",
+      "line": "Sandalwood forest, Stone Age dolmens and fruit farms in the rain shadow beyond Munnar."
+    },
+    "eat": [
+      "Lunch on a cardamom and pepper farm",
+      "Marayoor jaggery"
+    ],
+    "do": [
+      "Bamboo rafting on Periyar Lake",
+      "Paragliding at Vagamon"
+    ],
+    "months": "September to May"
+  },
+  {
+    "slug": "kottayam",
+    "name": "Kottayam",
+    "ml": "കോട്ടയം",
+    "region": "Central",
+    "photo": "kottayam-kumarakom",
+    "line": "Letters, lakes and latex: Kumarakom on the shore of Vembanad.",
+    "mustSee": [
+      "Kumarakom and Vembanad Lake",
+      "Kumarakom Bird Sanctuary",
+      "Vaikom Mahadeva Temple",
+      "Rubber estates of the midlands"
+    ],
+    "hidden": {
+      "name": "Ilaveezhapoonchira",
+      "line": "A high valley of grass and rock where, the name says, no leaves fall."
+    },
+    "eat": [
+      "Duck roast with appam",
+      "Toddy-shop tapioca and fish curry"
+    ],
+    "do": [
+      "A village life walk in Kumarakom",
+      "A sunset canoe on Vembanad"
+    ],
+    "months": "September to March"
+  },
+  {
+    "slug": "alappuzha",
+    "name": "Alappuzha",
+    "ml": "ആലപ്പുഴ",
+    "region": "South",
+    "photo": "alappuzha-snake-boat",
+    "line": "Houseboats, snake boats and rice fields below sea level.",
+    "mustSee": [
+      "A houseboat night on Vembanad",
+      "The Nehru Trophy Boat Race in August",
+      "Kuttanad's rice fields below sea level",
+      "Marari Beach"
+    ],
+    "hidden": {
+      "name": "Pathiramanal",
+      "line": "A small island of birds in the middle of Vembanad Lake."
+    },
+    "eat": [
+      "Karimeen fry and duck curry",
+      "Ambalapuzha palpayasam"
+    ],
+    "do": [
+      "A country boat through the village canals",
+      "Lunch at a lakeside toddy shop"
+    ],
+    "months": "September to March; August for the boat races"
+  },
+  {
+    "slug": "pathanamthitta",
+    "name": "Pathanamthitta",
+    "ml": "പത്തനംതിട്ട",
+    "region": "South",
+    "photo": "pathanamthitta-gavi",
+    "line": "Gavi's forests, Aranmula's metal mirrors and the hills of Sabarimala.",
+    "mustSee": [
+      "Gavi, inside the Periyar forest",
+      "Aranmula and its handmade metal mirrors",
+      "Sabarimala, the pilgrimage of November to January",
+      "Perunthenaruvi Falls"
+    ],
+    "hidden": {
+      "name": "Gavi by jeep",
+      "line": "A forest road with elephants, mist and a lake at the end."
+    },
+    "eat": [
+      "Aranmula Vallasadya, a feast of more than 60 dishes",
+      "Kappa and fish curry"
+    ],
+    "do": [
+      "Boating on the Gavi lake",
+      "The Aranmula boat race in August or September"
+    ],
+    "months": "September to February"
+  },
+  {
+    "slug": "kollam",
+    "name": "Kollam",
+    "ml": "കൊല്ലം",
+    "region": "South",
+    "photo": "kollam-munroe-island",
+    "line": "Ashtamudi Lake, Munroe Island's canals and the cashew trade.",
+    "mustSee": [
+      "Ashtamudi Lake",
+      "Munroe Island by canoe",
+      "Jatayu Earth's Center",
+      "Thenmala eco-tourism"
+    ],
+    "hidden": {
+      "name": "Palaruvi Falls",
+      "line": "A forest waterfall on the road to Tamil Nadu."
+    },
+    "eat": [
+      "Kollam cashews",
+      "Ashtamudi prawn and crab"
+    ],
+    "do": [
+      "The day-long boat ride from Kollam to Alappuzha",
+      "A coir-making village visit"
+    ],
+    "months": "September to March"
+  },
+  {
+    "slug": "thiruvananthapuram",
+    "name": "Thiruvananthapuram",
+    "ml": "തിരുവനന്തപുരം",
+    "region": "South",
+    "photo": "thiruvananthapuram-padmanabhaswamy",
+    "line": "The capital: a temple city, cliff beaches and Kovalam.",
+    "mustSee": [
+      "Sree Padmanabhaswamy Temple",
+      "The Varkala cliff",
+      "Kovalam's Lighthouse Beach",
+      "Napier Museum"
+    ],
+    "hidden": {
+      "name": "Ponmudi",
+      "line": "A hill station of 22 hairpin bends, about 60 km from the city."
+    },
+    "eat": [
+      "Cliff-top cafés at Varkala",
+      "A temple-style sadya"
+    ],
+    "do": [
+      "A surf lesson at Varkala or Kovalam",
+      "Ayurveda in Kovalam"
+    ],
+    "months": "October to March"
+  }
+]
